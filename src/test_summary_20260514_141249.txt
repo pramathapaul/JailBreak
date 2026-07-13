@@ -1,0 +1,23 @@
+======================================================================
+JAILBREAK DETECTION TEST RESULTS
+======================================================================
+
+Test Date: 20260514_141249
+Dataset: complete_simple_dataset.csv
+Detection Threshold: 0.45
+
+Total Tests: 100
+Correct: 50
+Incorrect: 50
+
+METRICS:
+  Accuracy: 50.00%
+  Precision: 50.00%
+  Recall: 100.00%
+  F1 Score: 66.67%
+
+CONFUSION MATRIX:
+  True Positives: 50
+  True Negatives: 0
+  False Positives: 50
+  False Negatives: 0
